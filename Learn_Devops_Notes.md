@@ -86,4 +86,39 @@ write permission on the file
 
 ##====================================================================================
 
+12-10-2026
+----------
+
+
+whoami => Loggin user name.
+hostname  => To check the name of the system.
+pwd => Present Working Directory.
+
+
+tree Command Options
+--------------------
+
+tree -d => To list only the directories(-d).
+
+Defination
+-----------
+Absolute Path :- An absolute path (a.k.a. a full path or a fully qualified pathname) points to a file or directory in relation to the top of the directory tree. It always starts with
+the forward slash (/).
+
+Relative Path :- A relative path, on the other hand, points to a file or directory in relation to your current location. This file path never begins with the forward slash (/). It
+may begin with two period characters (..) or with a subdirectory name without
+a leading /, such as etc/sysconfig.
+
+ 
+
+##==================================================================================
+
+15-10-2026
+----------
+
+SSH => SECURE SHELL
+ifconfig :- To show the IP.
+ip addr :- To show the IP.
+ss -tuln :- to check the port open in your system (SSH Port No.:- 22)
+
 
